@@ -31,12 +31,12 @@
 #
 # 5. Change the values in the "env" block to match your values.
 
-name: 'Build and Deploy to GKE'
+name: 'Build and Push Application Image'
 
 on:
   push:
     branches:
-      - '"main"'
+      - main
 
 env:
   PROJECT_ID: 'my-project' # TODO: update to your Google Cloud project ID
